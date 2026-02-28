@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacci Sequence Generator</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Fibonacci Generator</h1>
+            <p>Generate the infinite sequence with precision.</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="input-section">
+
+                <!-- Section 1: Generate By Count -->
+                <div class="input-group">
+                    <label>Generate exact count of sequence:</label>
+                    <div class="preset-options" id="count-presets">
+                        <button class="preset-btn count-btn active" data-value="10">10</button>
+                        <button class="preset-btn count-btn" data-value="50">50</button>
+                        <button class="preset-btn count-btn" data-value="100">100</button>
+                        <button class="preset-btn count-btn" data-value="200">200</button>
+                        <button class="preset-btn count-btn" data-value="500">500</button>
+                        <button class="preset-btn count-btn" data-value="1000">1000</button>
+                    </div>
+
+                    <div class="custom-input-wrapper">
+                        <span>OR input count:</span>
+                        <input type="number" id="custom-count" placeholder="Custom count" min="1" max="100000">
+                    </div>
+
+                    <button id="generate-count-btn" class="primary-btn" style="margin-top: 0.5rem;">
+                        <span>Generate Sequence</span>
+                    </button>
+                </div>
+
+                <div class="divider"><span>OR</span></div>
+
+                <!-- Section 2: Generate By Max Value -->
+                <div class="input-group">
+                    <label>Generate sequence up to value:</label>
+                    <div class="preset-options" id="value-presets">
+                        <button class="preset-btn value-btn" data-value="100">100</button>
+                        <button class="preset-btn value-btn" data-value="500">500</button>
+                        <button class="preset-btn value-btn" data-value="1000">1,000</button>
+                        <button class="preset-btn value-btn" data-value="5000">5,000</button>
+                        <button class="preset-btn value-btn" data-value="10000">10,000</button>
+                    </div>
+
+                    <div class="custom-input-wrapper">
+                        <span>OR input value:</span>
+                        <input type="number" id="custom-value" placeholder="Custom max value" min="1">
+                    </div>
+
+                    <button id="generate-value-btn" class="primary-btn" style="margin-top: 0.5rem;">
+                        <span>Generate Sequence</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <!-- Output Header with Count -->
+                <div class="output-header">
+                    <h2>Result</h2>
+                    <span id="count-badge">0 items</span>
+                </div>
+                <!-- Display Box -->
+                <div id="display-box" class="display-box">
+                    <p class="placeholder-text">The sequence will appear here...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
